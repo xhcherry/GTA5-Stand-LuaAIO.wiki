@@ -1,3 +1,19 @@
+## lua官方联系方式
+
+夜幕：859074951
+
+GRANDTOURINGVIP：642072208
+
+daidai：343798401
+
+jinxScript：https://github.com/Prisuhm/JinxScript
+
+Heist Control：https://github.com/IceDoomfist/Stand-Heist-Control
+
+heezy：这玩意破解版，没官方，lj官方要付费
+
+## stand与暗星双开问题
+
 很多玩家非常喜欢使用stand和暗星双开，因stand强大的保护和暗星强大的任务功能
 
 但使用这两个双开的玩家发现自己变得更容易被崩了，即使stand保护都开了

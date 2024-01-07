@@ -1,3 +1,20 @@
+## windows关闭杀毒
+
+![](https://pic.xhcheats.cn/assets/2023/12/24/013007.png)
+
+如果不是下图的样子，就把电脑里面的保护软件全部退出
+
+![](https://pic.xhcheats.cn/assets/2023/12/24/013016.png)
+
+![](https://pic.xhcheats.cn/assets/2023/12/24/013023.png)
+
+下图即为成功
+
+![](https://pic.xhcheats.cn/assets/2023/12/24/013029.png)
+
+
+## windows修改用户名
+
 运行(快捷键Win+R)窗口，输入 regedit 命令，确定或回车，可以快速打开注册表编辑器
 
 ![](https://pic.xhcheats.cn/assets/2023/12/24/015146.png)
