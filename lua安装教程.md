@@ -68,7 +68,7 @@ https://github.com/xhcherry/GTA5-Stand-LuaAIO
 
 ![](https://pic.xhcheats.cn/assets/2023/12/24/011718.png)
 
-注意把名字这里直接改成Stand，然后点击create fork
+注意把名字这里直接改成Stand**(重要重要Stand，大写S，一个字母都不可以错)**，然后才能点击create fork
 
 ![](https://pic.xhcheats.cn/assets/2023/12/24/011725.png)
 
