@@ -2,6 +2,7 @@
 
 ## Git环境配置
 
+首先安装git：
 [点此下载git安装环境软件](https://github.com/git-for-windows/git/releases/download/v2.40.1.windows.1/Git-2.40.1-64-bit.exe)
 
 下载完成后直接打开，进入如下图安装步骤，然后就一直next就行了，什么都不用管，全部默认，全部next
@@ -14,49 +15,7 @@
 
 接下来进入GitHub官网：https://github.com/
 
-点击下图中左上角的sign up
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011525.png)
-
-下图设置邮箱
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011531.png)
-
-设置密码
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011538.png)
-
-设置GitHub用户名
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011551.png)
-
-下图输入n后continue
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011558.png)
-
-下图过人机验证
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011606.png)
-
-下图输入邮箱中收到的验证码
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011612.png)
-
-根据下图选择
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011620.png)
-
-下图中什么都不用勾，直接continue
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011630.png)
-
-下图往下拉就能看到下图中的选项，点击继续
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011638.png)
-
-如下图，GitHub账号新建成功
-
-![](https://pic.xhcheats.cn/assets/2023/12/24/011644.png)
+点击左上角的sign up自己注册一个账号
 
 ## 拉取Stand lua合集
 
@@ -64,7 +23,7 @@
 
 https://github.com/xhcherry/GTA5-Stand-LuaAIO
 
-点击下图篮圈中的fork（先把旁边的⭐star也点一下）
+**点击下图篮圈中的fork（先把旁边的⭐star也点一下），非常感谢**
 
 ![](https://pic.xhcheats.cn/assets/2023/12/24/011718.png)
 
