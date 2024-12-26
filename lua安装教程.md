@@ -7,7 +7,7 @@
 
 下载完成后直接打开，进入如下图安装步骤，然后就一直next就行了，什么都不用管，全部默认，全部next
 
-![](https://pic.xhcheats.cn/assets/2023/12/24/011508.png)
+![](assets/1.png)
 
 如下图就是安装完成了，别打勾，然后finish
 
