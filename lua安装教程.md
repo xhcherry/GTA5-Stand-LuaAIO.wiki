@@ -103,4 +103,6 @@ git clone
 
 然后输入 ```git pull``` 回车后就会自动更新了
 
+![](assets/luainstall/18.png)
+
 然后正常玩游戏使用即可
